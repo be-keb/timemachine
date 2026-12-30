@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "timemachine-clock"
+version = "0.1.0"
+description = "Deterministic application time for Python tests, without changing the system clock."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Timemachine contributors"}]
+keywords = ["testing", "time", "clock", "datetime", "freeze"]
+classifiers = ["Development Status :: 3 - Alpha", "Programming Language :: Python :: 3", "Topic :: Software Development :: Testing"]
+dependencies = []
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[project.scripts]
+timemachine = "timemachine.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["timemachine*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
