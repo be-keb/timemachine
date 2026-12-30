@@ -1,5 +1,8 @@
-# Timemachine
+<h1><p align="center" font><bold>TimeMachine</bold></p></h1>
 
+<p align="center">
+  <img src="image.png" alt="time_machine" width="600">
+</p>
 A Python clock and CLI for deterministic time-dependent tests. It never changes your computer's actual clock.
 
 ## Install
